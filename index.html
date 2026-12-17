@@ -1,49 +1,46 @@
 <!DOCTYPE html>
-
-<html>
+<html lang="en">
 <head>
-<title>Homepage</title>
-  <link rel="icon" href="favicon.ico"/>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Homepage</title>
+  <link rel="icon" href="favicon.ico">
+  <link rel="apple-touch-icon" href="favicon.png">
   <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-<div class="center">
+<main class="card">
+  <picture>
+    <source srcset="night.webp" type="image/webp" media="(prefers-color-scheme: dark)">
+    <source srcset="day.webp" type="image/webp">
+    <img src="day.jpg" alt="" width="576" height="576">
+  </picture>
 
-<picture>
-  <source srcset="night.jpg" media="(prefers-color-scheme: dark)">
-  <img src="day.jpg">
-</picture>
-
-<nav>
-
-<ul>
-  <li><a href="https://www.youtube.com/"><span class="accent">~</span>youtube</a></li>
-  <li><a href="https://cloud.ico.wf/"><span class="accent">~</span>nextcloud</a></li>
-  <li><a href="https://annas-archive.pk/"><span class="accent">~</span>archive</a></li>
-  <li><a href="https://ext.to/"><span class="accent">~</span>ext</a></li>
-  <li><a href="https://orpheus.network/"><span class="accent">~</span>orpheus</a></li>
-  <li><a href="https://redacted.sh/"><span class="accent">~</span>redacted</a></li>
-  <li><a href="https://jpopsuki.eu/"><span class="accent">~</span>jpopsuki</a></li>
-  <li><a href="https://avistaz.to/"><span class="accent">~</span>avistaz</a></li>
-</ul>
-
-<ul>
-  <li><a href="https://jisho.org/"><span class="accent">~</span>jisho</a></li>
-  <li><a href="https://reader.ttsu.app/"><span class="accent">~</span>ttsu</a></li>
-  <li><a href="https://claude.ai/"><span class="accent">~</span>claude</a></li>
-  <li><a href="https://hckrnews.com/"><span class="accent">~</span>hckr</a></li>
-  <li><a href="https://r.ico.wf/"><span class="accent">~</span>redlib</a></li>
-  <li><a href="https://y.ico.wf/"><span class="accent">~</span>yarr</a></li>
-  <li><a href="https://d.ico.wf/"><span class="accent">~</span>readeck</a></li>
-  <li><a href="http://localhost:8096/"><span class="accent">~</span>jellyfin</a></li>
-</ul>
- 
-</nav>
-
-</div>
+  <nav>
+    <ul>
+      <li><a href="https://www.youtube.com/">youtube</a></li>
+      <li><a href="https://cloud.ico.wf/">nextcloud</a></li>
+      <li><a href="https://annas-archive.pk/">archive</a></li>
+      <li><a href="https://ext.to/">ext</a></li>
+      <li><a href="https://orpheus.network/">orpheus</a></li>
+      <li><a href="https://redacted.sh/">redacted</a></li>
+      <li><a href="https://jpopsuki.eu/">jpopsuki</a></li>
+      <li><a href="https://avistaz.to/">avistaz</a></li>
+    </ul>
+    <ul>
+      <li><a href="https://jisho.org/">jisho</a></li>
+      <li><a href="https://reader.ttsu.app/">ttsu</a></li>
+      <li><a href="https://claude.ai/">claude</a></li>
+      <li><a href="https://hckrnews.com/">hckr</a></li>
+      <li><a href="https://r.ico.wf/">redlib</a></li>
+      <li><a href="https://y.ico.wf/">yarr</a></li>
+      <li><a href="https://d.ico.wf/">readeck</a></li>
+      <li><a href="http://localhost:8096/">jellyfin</a></li>
+    </ul>
+  </nav>
+</main>
 
 </body>
 </html>
-
